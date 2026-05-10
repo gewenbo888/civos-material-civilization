@@ -6,9 +6,9 @@ Part of the **civos** ecosystem at https://civos.psyverse.fun — ten interlocki
 
 ## Links
 
-- **Live:** https://material-civilization.psyverse.fun
+- **Live:** https://civos-material-civilization.psyverse.fun
 - **Hub:** https://civos.psyverse.fun
-- **GitHub:** https://github.com/gewenbo888/material-civilization
+- **GitHub:** https://github.com/gewenbo888/civos-material-civilization
 
 ## Stack
 
